@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TechInack | Innovating Tomorrow</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    :root{
+      --ink-black:#0d1b2a;
+      --prussian-blue:#1b263b;
+      --dusk-blue:#415a77;
+      --dusty-denim:#778da9;
+      --alabaster-grey:#e0e1dd;
+    }
+
+    body{
+      background-color:var(--alabaster-grey);
+      color:var(--ink-black);
+      scroll-behavior:smooth;
+    }
+
+    .navbar{
+      background-color:var(--prussian-blue);
+    }
+
+    .navbar a{
+      color:white !important;
+      font-weight:500;
+    }
+
+    .section{
+      padding:70px 0;
+    }
+
+    .section-title{
+      color:var(--prussian-blue);
+      font-weight:700;
+      margin-bottom:30px;
+    }
+
+    .card{
+      background-color:white;
+      border:none;
+      box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    footer{
+      background-color:var(--ink-black);
+      color:white;
+      padding:20px 0;
+    }
+
+    .team-img{
+  width:140px;          /* wider */
+  height:180px;         /* taller */
+  border-radius:50%;   /* ellipse shape */
+  object-fit:cover;
+  margin-bottom:15px;
+}
+
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg fixed-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#home">TechInack</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#team">Team</a></li>
+        <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="#tech">Technology</a></li>
+        <li class="nav-item"><a class="nav-link" href="#reviews">Reviews</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Home / Carousel -->
+<section id="home" class="mt-5">
+  <div id="companyCarousel" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      <div class="carousel-item active"><img src="c1.jpg" class="d-block w-100" style="height: 790px; object-fit:cover;">
+</div>
+      <div class="carousel-item"><img src="c2.jpg" class="d-block w-100" style="height: 790px; object-fit:cover;">
+</div>
+      <div class="carousel-item"><img src="c3.jpg" class="d-block w-100" style="height:790px; object-fit:cover;">
+</div>
+      <div class="carousel-item"><img src="c4.jpg" class="d-block w-100" style="height:790px; object-fit:cover;">
+</div>
+      <div class="carousel-item"><img src="c5.jpg" class="d-block w-100" style="height:790px; object-fit:cover;">
+</div>
+    </div>
+  </div>
+</section>
+
+<!-- About Us -->
+<section id="about" class="section container">
+  <h2 class="section-title text-center">About TechInack</h2>
+  <p class="text-center">TechInack is a technology-driven company focused on delivering innovative digital solutions including web, mobile, cloud and AI-based systems. We help businesses grow with scalable and secure applications.</p>
+</section>
+
+<!-- Team -->
+<section id="team" class="section container">
+  <h2 class="section-title text-center">Leadership & Team</h2>
+
+  <div class="row g-4 justify-content-center">
+
+    <!-- CEO -->
+    <div class="col-md-3">
+      <div class="card p-3 text-center">
+        <img src="am.jpg" class="team-img mx-auto d-block" alt="CEO">
+        <h5>Fang Leng</h5>
+        <p class="text-muted">Chief Executive Officer (CEO)</p>
+      </div>
+    </div>
+
+    <!-- CTO -->
+   <div class="col-md-3">
+  <div class="card p-3 text-center">
+    <img src="am1.jpg" class="team-img mx-auto d-block" alt="CTO">
+    <h5>Jeon Jungkook</h5>
+    <p class="text-muted">Chief Technology Officer (CTO)</p>
+  </div>
+</div>
+
+
+
+    <!-- Senior Web Developer -->
+    <div class="col-md-3">
+      <div class="card p-3 text-center">
+        <img src="aw.jpg" class="team-img mx-auto d-block" alt="Web Lead">
+        <h5>J.Jeyani</h5>
+        <p class="text-muted">Senior Web Developer</p>
+      </div>
+    </div>
+
+    <!-- Senior Mobile Developer -->
+    <div class="col-md-3">
+      <div class="card p-3 text-center">
+        <img src="aw1.jpg" class="team-img mx-auto d-block" alt="Mobile Lead">
+        <h5>Janice Wu</h5>
+        <p class="text-muted">Senior Mobile Developer</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- Services -->
+<section id="services" class="section container">
+  <h2 class="section-title text-center">Our Services</h2>
+  <div class="row g-4">
+    <div class="col-md-4"><div class="card p-3"><h5>Web Development</h5><p>Modern, responsive websites and web apps.</p></div></div>
+    <div class="col-md-4"><div class="card p-3"><h5>Mobile App Development</h5><p>High-performance Android & iOS apps.</p></div></div>
+    <div class="col-md-4"><div class="card p-3"><h5>Cloud & AI</h5><p>Smart cloud-based AI solutions.</p></div></div>
+  </div>
+</section>
+
+<!-- Technology -->
+<section id="tech" class="section container">
+  <h2 class="section-title text-center">Technologies We Use</h2>
+  <p class="text-center">HTML, CSS, Bootstrap, JavaScript, React, Node.js, Python, Java, MySQL, MongoDB, AWS, Firebase</p>
+</section>
+
+<!-- Reviews -->
+<section id="reviews" class="section container">
+  <h2 class="section-title text-center">Client Reviews</h2>
+  <div class="row g-4">
+    <div class="col-md-4"><div class="card p-3"><p>"Excellent service and timely delivery."</p><strong>- Client A</strong></div></div>
+    <div class="col-md-4"><div class="card p-3"><p>"Highly professional development team."</p><strong>- Client B</strong></div></div>
+    <div class="col-md-4"><div class="card p-3"><p>"Great UI and robust backend."</p><strong>- Client C</strong></div></div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="section container">
+  <h2 class="section-title text-center">Contact Us</h2>
+  <p class="text-center">Email: contact@techinack.com | Phone: +91 98765 43210</p>
+</section>
+
+<!-- Footer -->
+<footer class="text-center">
+  <p>© 2026 TechInack. All Rights Reserved.</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

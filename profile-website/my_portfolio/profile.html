@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Jeyani J | Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Bootstrap CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body { background-color: #f2e9e4; }
+    .navbar { background-color: #22223b; }
+    .navbar a { color: #fff !important; }
+    .section-title { color: #22223b; }
+    .badge-skill { background-color: #4a4e69; }
+    .card { border: none; }
+  </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg fixed-top shadow">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">Jeyani J</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a href="#profile" class="nav-link">Profile</a></li>
+        <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
+        <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+        <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="container mt-5 pt-5">
+
+<!-- PROFILE -->
+<section id="profile" class="my-5">
+  <h2 class="section-title mb-4">Profile</h2>
+  <div class="card shadow p-4">
+    <div class="row align-items-center">
+      <div class="col-md-4 text-center">
+        <img src="images/me.jpeg" class="img-fluid rounded-circle" width="230">
+      </div>
+      <div class="col-md-8">
+        <h3>Jeyani J</h3>
+        <p class="fw-semibold">Computer Science & Engineering Student</p>
+        <p>
+          Full-Stack Developer with experience in React, Bootstrap, PHP and
+          foundational AI/ML concepts. Passionate about building intelligent
+          and user-centric web applications.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="my-5">
+  <h2 class="section-title mb-4">Skills</h2>
+  <div class="row g-3">
+    <div class="col-md-4">
+      <span class="badge badge-skill p-3 text-white w-100">React.js</span>
+    </div>
+    <div class="col-md-4">
+      <span class="badge badge-skill p-3 text-white w-100">Bootstrap</span>
+    </div>
+    <div class="col-md-4">
+      <span class="badge badge-skill p-3 text-white w-100">Machine Learning</span>
+    </div>
+    <div class="col-md-4">
+      <span class="badge badge-skill p-3 text-white w-100">Java</span>
+    </div>
+    <div class="col-md-4">
+      <span class="badge badge-skill p-3 text-white w-100">MySQL</span>
+    </div>
+    <div class="col-md-4">
+      <span class="badge badge-skill p-3 text-white w-100">Git & GitHub</span>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="my-5">
+  <h2 class="section-title mb-4">Projects</h2>
+  <div class="row g-4">
+    <div class="col-md-6">
+      <div class="card shadow p-3">
+        <h5>Aurora Velvet Pearl Palace</h5>
+        <p>React-based Hotel Billing Web Application with automated bill generation.</p>
+      </div>
+    </div>
+    <div class="col-md-6">
+      <div class="card shadow p-3">
+        <h5>Code Mate – AI DSA Buddy</h5>
+        <p>AI-powered DSA problem solver using Gemini API & YouTube Data API.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="my-5">
+  <h2 class="section-title mb-4">Contact</h2>
+
+  <div class="card shadow p-4">
+    <div class="row g-4">
+      <div class="col-md-6">
+        <p><strong>Email:</strong> jeyani023@gmail.com</p>
+        <p><strong>Phone:</strong> 8870350023</p>
+        <p>
+          <a href="https://github.com/Jeyani23" target="_blank">GitHub</a> |
+          <a href="https://www.linkedin.com/in/jeyani-jeeva-714113300" target="_blank">LinkedIn</a>
+        </p>
+      </div>
+
+      <div class="col-md-6">
+        <form onsubmit="sendMessage(); return false;">
+          <input type="text" id="name" class="form-control mb-3" placeholder="Your Name" required>
+          <input type="email" id="email" class="form-control mb-3" placeholder="Your Email" required>
+          <textarea id="message" class="form-control mb-3" rows="3" placeholder="Your Message" required></textarea>
+          <button class="btn btn-dark w-100">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  function sendMessage() {
+    const name = document.getElementById("name").value;
+    const email = document.getElementById("email").value;
+    const message = document.getElementById("message").value;
+
+    const mailtoLink = `mailto:jeyani023@gmail.com?subject=Portfolio Message from ${name}&body=Email: ${email}%0D%0A%0D%0A${message}`;
+
+    window.location.href = mailtoLink;
+  }
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
