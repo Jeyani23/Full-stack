@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>BMI History</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+
+<div class="navbar">
+
+    <div class="nav-container">
+
+        <div class="logo">
+            ABC Hospital – Patient Health Portal
+        </div>
+
+        <div class="menu">
+            <a href="/profile">Profile</a>
+            <a href="/bmi">BMI Calculator</a>
+            <a href="/history">BMI History</a>
+            <a href="/">Logout</a>
+        </div>
+
+    </div>
+
+</div>
+
+
+<div class="box">
+
+<h2>BMI History</h2>
+
+<div class="table-container">
+
+<table>
+
+<tr>
+<th>Name</th>
+<th>Age</th>
+<th>Gender</th>
+<th>Phone</th>
+<th>Height</th>
+<th>Weight</th>
+<th>BMI</th>
+<th>Status</th>
+</tr>
+
+<% history.forEach(function(item){ %>
+
+<tr>
+<td><%= item.name %></td>
+<td><%= item.age %></td>
+<td><%= item.gender %></td>
+<td><%= item.phone %></td>
+<td><%= item.height %></td>
+<td><%= item.weight %></td>
+<td><%= item.bmi %></td>
+<td><%= item.status %></td>
+</tr>
+
+<% }) %>
+
+</table>
+
+</div>
+
+</div>
+
+</body>
+<footer class="footer">
+© 2026 ABC Hospital | Patient Health Monitoring System
+</footer>
+</html>

@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en" ng-app="bmiApp">
+
+<head>
+<meta charset="UTF-8">
+<title>Health BMI Checker</title>
+
+<script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+
+<style>
+
+body{
+margin:0;
+font-family: 'Segoe UI', sans-serif;
+background: linear-gradient(120deg,#ff9a9e,#fad0c4);
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.main-box{
+background:white;
+padding:35px;
+width:380px;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+text-align:center;
+}
+
+h2{
+margin-bottom:20px;
+color:#444;
+}
+
+label{
+display:block;
+text-align:left;
+margin-top:10px;
+font-weight:600;
+}
+
+input{
+width:100%;
+padding:10px;
+margin-top:5px;
+border-radius:8px;
+border:1px solid #ccc;
+font-size:15px;
+}
+
+button{
+margin-top:20px;
+width:100%;
+padding:12px;
+border:none;
+border-radius:10px;
+background:#ff6b81;
+color:white;
+font-size:16px;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+background:#ff4757;
+}
+
+.liveResult{
+margin-top:20px;
+background:#f5f6fa;
+padding:15px;
+border-radius:10px;
+}
+
+.bmi-value{
+font-size:22px;
+font-weight:bold;
+color:#2f3542;
+}
+
+.note{
+font-size:14px;
+margin-top:8px;
+}
+
+.under{color:#e67e22;}
+.normal{color:#27ae60;}
+.over{color:#2980b9;}
+.obese{color:#e74c3c;}
+
+</style>
+</head>
+
+<body ng-controller="bmiController">
+    <div class="navbar">
+<a href="/profile">Profile</a>
+<a href="/bmi">BMI Calculator</a>
+<a href="/history">History</a>
+<a href="/">Logout</a>
+</div>
+
+<div class="main-box">
+
+<h2> BMI Health Checker </h2>
+
+<form action="/bmicalculator" method="POST">
+
+<label>Height (meters)</label>
+<input type="number" step="0.01" name="height" ng-model="height" required>
+
+<label>Weight (kg)</label>
+<input type="number" step="0.1" name="weight" ng-model="weight" required>
+
+<button type="submit">Calculate</button>
+
+</form>
+
+<div class="liveResult" ng-if="height && weight">
+
+<p class="bmi-value">
+Your BMI: {{ (weight/(height*height)) | number:2 }}
+</p>
+
+<p ng-if="(weight/(height*height)) < 18.5" class="note under">
+You are underweight. Try increasing nutritious food intake.
+</p>
+
+<p ng-if="(weight/(height*height)) >= 18.5 && (weight/(height*height)) < 24.9" class="note normal">
+Great! Your BMI is in the healthy range.
+</p>
+
+<p ng-if="(weight/(height*height)) >= 25 && (weight/(height*height)) < 29.9" class="note over">
+Slightly overweight. Regular exercise is recommended.
+</p>
+
+<p ng-if="(weight/(height*height)) >= 30" class="note obese">
+BMI is high. Consider consulting a health expert.
+</p>
+
+</div>
+
+</div>
+
+<script>
+
+var app = angular.module("bmiApp", []);
+
+app.controller("bmiController", function($scope){
+$scope.height="";
+$scope.weight="";
+});
+
+</script>
+
+</body>
+</html>
