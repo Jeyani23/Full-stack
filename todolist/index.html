@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html ng-app="taskApp">
+<head>
+  <meta charset="UTF-8">
+  <title>Daily Task Tracker</title>
+
+  <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body ng-controller="TaskController">
+
+  <div class="wrapper">
+
+    <h2>Daily Task Tracker</h2>
+
+    <div class="summary">
+      Pending: {{getPendingCount()}} / Total: {{taskList.length}}
+    </div>
+
+    <div class="input-section">
+      <input type="text" ng-model="taskInput" placeholder="Enter your task">
+      <button ng-click="createTask()">Add Task</button>
+    </div>
+
+    <div class="filter-section">
+      <button ng-click="applyFilter('all')">All</button>
+      <button ng-click="applyFilter('pending')">Pending</button>
+      <button ng-click="applyFilter('done')">Done</button>
+    </div>
+
+    <div class="task-container">
+      <div class="task-item"
+           ng-repeat="item in taskList | filter:taskStatus">
+
+        <input type="checkbox" ng-model="item.done">
+
+        <span ng-class="{'strike': item.done}">
+          {{item.name}}
+        </span>
+
+        <button class="remove-btn"
+                ng-click="removeTask($index)">
+          Delete
+        </button>
+
+      </div>
+    </div>
+
+  </div>
+
+  <script src="app.js"></script>
+
+</body>
+</html>

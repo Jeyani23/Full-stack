@@ -1,0 +1,85 @@
+body {
+  margin: 0;
+  font-family: Verdana, sans-serif;
+  background: linear-gradient(to right, #4e73df, #1cc88a);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.wrapper {
+  background: #ffffff;
+  width: 420px;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+h2 {
+  text-align: center;
+  color: #4e73df;
+}
+
+.summary {
+  text-align: center;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.input-section {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+input[type="text"] {
+  padding: 7px;
+  width: 65%;
+  border-radius: 4px;
+  border: 1px solid #aaa;
+}
+
+button {
+  padding: 6px 10px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+.task-container {
+  margin-top: 10px;
+}
+
+.task-item {
+  background: #f8f9fc;
+  padding: 8px;
+  margin-bottom: 8px;
+  border-radius: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.strike {
+  text-decoration: line-through;
+  color: gray;
+}
+
+.remove-btn {
+  background: #e74a3b;
+  color: white;
+}
+
+.filter-section {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.filter-section button {
+  margin: 0 5px;
+  background: #d1d3e2;
+}
